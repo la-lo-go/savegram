@@ -1,0 +1,7 @@
+.agent/
+build/
+*.elf
+*.nro
+*.nacp
+*.map
+*.lst
